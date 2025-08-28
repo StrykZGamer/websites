@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala - God's Own Country</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        keralaGreen: '#0a5f38',
+                        keralaGold: '#ffb400',
+                        keralaBlue: '#0077be',
+                        keralaBrown: '#8b4513',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-pattern {
+            background: linear-gradient(135deg, rgba(10, 95, 56, 0.8) 0%, rgba(0, 119, 190, 0.8) 100%);
+        }
+        .section-pattern {
+            background: linear-gradient(45deg, #f0fff0 0%, #e6f5e6 100%);
+        }
+        .backwater-pattern {
+            background: linear-gradient(135deg, #e6f7ff 0%, #b3e0ff 100%);
+        }
+        .beach-pattern {
+            background: linear-gradient(135deg, #fff5e6 0%, #ffe6cc 100%);
+        }
+        .hills-pattern {
+            background: linear-gradient(135deg, #f0f8e6 0%, #e6f5d0 100%);
+        }
+        .culture-pattern {
+            background: linear-gradient(135deg, #fff0f0 0%, #ffe6e6 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-keralaGreen text-2xl font-bold">KERALA</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-keralaGreen transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-keralaGreen transition-colors">About</a>
+                    <a href="#destinations" class="text-gray-700 hover:text-keralaGreen transition-colors">Destinations</a>
+                    <a href="#culture" class="text-gray-700 hover:text-keralaGreen transition-colors">Culture</a>
+                    <a href="#cuisine" class="text-gray-700 hover:text-keralaGreen transition-colors">Cuisine</a>
+                    <a href="#contact" class="text-gray-700 hover:text-keralaGreen transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-keralaGreen">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4c74b6f6-c51b-4c93-817f-404fe5996215.png" alt="Panoramic view of Kerala's lush green landscapes with coconut palms, backwaters, and misty mountains in the background" class="w-full h-full object-cover" onerror="this.style.display='none'">
+            <div class="absolute inset-0 hero-pattern"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">KERALA</h1>
+            <p class="text-2xl md:text-3xl font-light mb-8">God's Own Country</p>
+            <p class="text-xl mb-8">Experience the serene beauty of pristine backwaters, lush green landscapes, and rich cultural heritage</p>
+            <button class="bg-keralaGold text-keralaGreen px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition-colors">
+                Explore Kerala
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 section-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-keralaGreen mb-4">Welcome to Paradise</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Kerala, nestled in the southwestern coast of India, is a land of incredible natural beauty and cultural richness. From serene backwaters to pristine beaches and misty hills, every corner tells a story.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-keralaGreen rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path>
+                                <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-keralaGreen mb-2">Natural Beauty</h3>
+                        <p class="text-gray-600">Lush green landscapes, 44 rivers, and diverse wildlife make Kerala a nature lover's paradise.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-keralaBlue rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-keralaBlue mb-2">Rich Culture</h3>
+                        <p class="text-gray-600">Home to ancient traditions, classical dance forms, and vibrant festivals that span centuries.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-keralaBrown rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-keralaBrown mb-2">Ayurveda</h3>
+                        <p class="text-gray-600">The birthplace of Ayurveda, offering authentic wellness treatments and rejuvenation therapies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-keralaGreen mb-4">Must-Visit Destinations</h2>
+                <p class="text-xl text-gray-600">Explore the diverse landscapes that make Kerala truly special</p>
+            </div>
+
+            <!-- Backwaters -->
+            <div class="mb-16 backwater-pattern rounded-3xl p-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold text-keralaBlue mb-4">Serene Backwaters</h3>
+                        <p class="text-gray-700 mb-6">
+                            Glide through the tranquil backwaters on traditional houseboats, surrounded by lush greenery and peaceful villages. 
+                            The network of canals, lakes, and rivers create a unique ecosystem that's perfect for relaxation.
+                        </p>
+                        <button class="bg-keralaBlue text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors">
+                            Explore Houseboats
+                        </button>
+                    </div>
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/180b7605-8cd7-484b-afac-36fdba1dbf78.png" alt="Traditional Kerala houseboat sailing through calm backwaters surrounded by coconut palms and green vegetation" class="rounded-2xl shadow-xl w-full" onerror="this.style.display='none'">
+                        <div class="absolute inset-0 bg-blue-100 opacity-20 rounded-2xl"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beaches -->
+            <div class="mb-16 beach-pattern rounded-3xl p-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="md:order-2">
+                        <h3 class="text-3xl font-bold text-orange-600 mb-4">Pristine Beaches</h3>
+                        <p class="text-gray-700 mb-6">
+                            Golden sands meeting the Arabian Sea, Kerala's beaches offer perfect sunset views and tranquil moments. 
+                            From bustling beach towns to secluded coves, there's a beach for every mood.
+                        </p>
+                        <button class="bg-orange-500 text-white px-6 py-2 rounded-full hover:bg-orange-600 transition-colors">
+                            Discover Beaches
+                        </button>
+                    </div>
+                    <div class="md:order-1 relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/91065ad8-7ae8-4956-8b13-09cec4ed77cf.png" alt="Golden sandy beach with palm trees lining the shore and turquoise waves of Arabian Sea under clear blue sky" class="rounded-2xl shadow-xl w-full" onerror="this.style.display='none'">
+                        <div class="absolute inset-0 bg-orange-100 opacity-20 rounded-2xl"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hill Stations -->
+            <div class="hills-pattern rounded-3xl p-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold text-green-700 mb-4">Misty Hills</h3>
+                        <p class="text-gray-700 mb-6">
+                            Escape to the cool climes of Western Ghats with tea plantations, spice gardens, and breathtaking viewpoints. 
+                            The hill stations offer perfect weather and panoramic views year-round.
+                        </p>
+                        <button class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition-colors">
+                            Visit Hills
+                        </button>
+                    </div>
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1d66f3ec-5787-4d8e-bf5f-3cfec0bee1f0.png" alt="Misty hills of Munnar with lush green tea plantations terraced on mountain slopes under cloudy sky" class="rounded-2xl shadow-xl w-full" onerror="this.style.display='none'">
+                        <div class="absolute inset-0 bg-green-100 opacity-20 rounded-2xl"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture" class="py-20 culture-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-red-600 mb-4">Rich Cultural Heritage</h2>
+                <p class="text-xl text-gray-600">Experience the vibrant traditions and artistic excellence</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl p-6 text-center card-hover">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-red-100 rounded-full flex items-center justify-center">
+                        <svg class="w-10 h-10 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.382l6.553 3.276A1 1 0 0018 15V3z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-red-600 mb-2">Kathakali</h3>
+                    <p class="text-gray-600">Classical dance-drama with elaborate costumes and expressive gestures</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 text-center card-hover">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-purple-100 rounded-full flex items-center justify-center">
+                        <svg class="w-10 h-10 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v8a2 2 0 01-2 2h-2a2 2 0 01-2-2V6z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-purple-600 mb-2">Theyyam</h3>
+                    <p class="text-gray-600">Ancient ritualistic dance form with magnificent costumes and masks</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 text-center card-hover">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+                        <svg class="w-10 h-10 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v2H7a1 1 0 100 2h2v2a1 1 0 102 0v-2h2a1 1 0 100-2h-2V7z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Onam</h3>
+                    <p class="text-gray-600">The harvest festival with flower carpets, feasts, and boat races</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 text-center card-hover">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+                        <svg class="w-10 h-10 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-600 mb-2">Art Forms</h3>
+                    <p class="text-gray-600">Traditional crafts including mural painting and wood carving</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cuisine Section -->
+    <section id="cuisine" class="py-20 bg-amber-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-amber-600 mb-4">Authentic Kerala Cuisine</h2>
+                <p class="text-xl text-gray-600">A culinary journey through flavors and spices</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-6 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dc512cbd-c3dd-402e-895b-381904a13acf.png" alt="Traditional Kerala sadhya meal served on banana leaf with various vegetarian dishes and rice" class="w-full h-48 object-cover rounded-xl mb-4" onerror="this.style.display='none'">
+                    <h3 class="text-xl font-semibold text-amber-600 mb-2">Sadhya</h3>
+                    <p class="text-gray-600">Traditional vegetarian feast served on banana leaf during festivals</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2cb90bb4-a56a-4b5e-99d0-c5736ac7ae6a.png" alt="Kerala seafood platter with fried fish, prawn curry, and fish molee in traditional clay pots" class="w-full h-48 object-cover rounded-xl mb-4" onerror="this.style.display='none'">
+                    <h3 class="text-xl font-semibold text-amber-600 mb-2">Seafood Delights</h3>
+                    <p class="text-gray-600">Fresh catch from the Arabian Sea prepared with local spices</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/273416ad-1e6f-4c82-9bd8-76b6f2c2294f.png" alt="Coconut-based Kerala dishes including stew, chutney, and traditional desserts in copper vessels" class="w-full h-48 object-cover rounded-xl mb-4" onerror="this.style.display='none'">
+                    <h3 class="text-xl font-semibold text-amber-600 mb-2">Coconut Specialties</h3>
+                    <p class="text-gray-600">Dishes made with fresh coconut, a staple in Kerala cooking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-keralaGreen text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Plan Your Visit</h2>
+                <p class="text-xl opacity-90">Experience the magic of God's Own Country</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Get in Touch</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:border-white/40 text-white placeholder-white/70">
+                        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:border-white/40 text-white placeholder-white/70">
+                        <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:border-white/40 text-white placeholder-white/70"></textarea>
+                        <button type="submit" class="bg-keralaGold text-keralaGreen px-8 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Tourist Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-keralaGold rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-keralaGreen" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <p>Kerala Tourism Development Corporation, Trivandrum, Kerala</p>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-keralaGold rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-keralaGreen" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                                </svg>
+                            </div>
+                            <p>+91 7511181567</p>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-keralaGold rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-keralaGreen" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                                </svg>
+                            </div>
+                            <p>AADARSH@keralatourism.org</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-keralaGold text-2xl font-bold mb-4">കേരളം</p>
+            <p class="text-gray-400 mb-6">"God's Own Country - Where nature and culture embrace in perfect harmony"</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-keralaGold transition-colors">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
